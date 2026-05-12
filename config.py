@@ -1,0 +1,7 @@
+PAGE_TITLE = "ResumeAnalyst — AI Resume Screener"
+PAGE_ICON = "🎯"
+MODEL_NAME = "sentence-transformers/all-MiniLM-L6-v2"
+BATCH_SIZE = 32
+MIN_TEXT_LENGTH = 20
+PREVIEW_CHAR_LIMIT = 5000
+STRONG_MATCH_THRESHOLD = 60
